@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-30T17:35:31.583Z",
+  "run_at": "2026-12-02T00:34:45.229Z",
   "floors": {
     "trades": 37,
     "trades_v2": 451,
@@ -26,20 +26,20 @@
     },
     "signal_log": {
       "floor": 1938,
-      "mode": "daily",
-      "read": 1868,
-      "live": 4228,
+      "mode": "full",
+      "read": 4258,
+      "live": 4258,
       "prior": 4228,
-      "fetched": 4228,
+      "fetched": 4258,
       "written": true,
       "reason": null,
       "shards": {
         "2026-09": 373,
         "2026-10": 1565,
-        "2026-11": 2290
+        "2026-11": 2320
       },
-      "last_full_month": "2026-11",
-      "changed_outside_window": null
+      "last_full_month": "2026-12",
+      "changed_outside_window": 441
     },
     "settings": {
       "fetched": 1,
@@ -64,8 +64,8 @@
     },
     "rating_snapshots": {
       "floor": 2944,
-      "mode": "daily",
-      "read": 15970,
+      "mode": "full",
+      "read": 29398,
       "live": 29398,
       "prior": 29398,
       "fetched": 29398,
@@ -77,8 +77,8 @@
         "2026-10": 974,
         "2026-11": 26454
       },
-      "last_full_month": "2026-11",
-      "changed_outside_window": null
+      "last_full_month": "2026-12",
+      "changed_outside_window": 2162
     }
   }
 }
