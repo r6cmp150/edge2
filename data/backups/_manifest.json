@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-02T00:34:45.229Z",
+  "run_at": "2026-12-03T05:46:15.596Z",
   "floors": {
     "trades": 37,
     "trades_v2": 451,
@@ -26,10 +26,10 @@
     },
     "signal_log": {
       "floor": 1938,
-      "mode": "full",
-      "read": 4258,
+      "mode": "daily",
+      "read": 1602,
       "live": 4258,
-      "prior": 4228,
+      "prior": 4258,
       "fetched": 4258,
       "written": true,
       "reason": null,
@@ -39,7 +39,7 @@
         "2026-11": 2320
       },
       "last_full_month": "2026-12",
-      "changed_outside_window": 441
+      "changed_outside_window": null
     },
     "settings": {
       "fetched": 1,
@@ -64,8 +64,8 @@
     },
     "rating_snapshots": {
       "floor": 2944,
-      "mode": "full",
-      "read": 29398,
+      "mode": "daily",
+      "read": 11213,
       "live": 29398,
       "prior": 29398,
       "fetched": 29398,
@@ -78,7 +78,7 @@
         "2026-11": 26454
       },
       "last_full_month": "2026-12",
-      "changed_outside_window": 2162
+      "changed_outside_window": null
     }
   }
 }
