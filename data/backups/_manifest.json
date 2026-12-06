@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-05T14:48:37.941Z",
+  "run_at": "2026-12-06T14:46:53.494Z",
   "floors": {
     "trades": 37,
     "trades_v2": 451,
@@ -29,7 +29,7 @@
       "mode": "daily",
       "read": 1572,
       "live": 4503,
-      "prior": 4362,
+      "prior": 4503,
       "fetched": 4503,
       "written": true,
       "reason": null,
