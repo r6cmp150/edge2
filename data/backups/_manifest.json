@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T22:32:48.165Z",
+  "run_at": "2026-12-12T21:09:47.452Z",
   "floors": {
     "trades": 37,
     "trades_v2": 451,
@@ -27,7 +27,7 @@
     "signal_log": {
       "floor": 1938,
       "mode": "daily",
-      "read": 1343,
+      "read": 1210,
       "live": 4578,
       "prior": 4578,
       "fetched": 4578,
@@ -68,7 +68,7 @@
       "mode": "daily",
       "read": 4831,
       "live": 34229,
-      "prior": 33442,
+      "prior": 34229,
       "fetched": 34229,
       "written": true,
       "reason": null,
