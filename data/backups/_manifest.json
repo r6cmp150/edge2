@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-19T11:08:33.488Z",
+  "run_at": "2026-12-20T11:17:16.381Z",
   "floors": {
     "trades": 37,
     "trades_v2": 451,
@@ -19,7 +19,7 @@
     },
     "trades_v2": {
       "fetched": 953,
-      "prior": 945,
+      "prior": 953,
       "floor": 451,
       "written": true,
       "reason": null
@@ -29,7 +29,7 @@
       "mode": "daily",
       "read": 1291,
       "live": 4989,
-      "prior": 4840,
+      "prior": 4989,
       "fetched": 4989,
       "written": true,
       "reason": null,
@@ -58,7 +58,7 @@
     },
     "signal_snapshot_at_buy": {
       "fetched": 636,
-      "prior": 628,
+      "prior": 636,
       "floor": 88,
       "written": true,
       "reason": null
@@ -68,7 +68,7 @@
       "mode": "daily",
       "read": 31536,
       "live": 60934,
-      "prior": 56953,
+      "prior": 60934,
       "fetched": 60934,
       "written": true,
       "reason": null,
