@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-21T13:40:41.037Z",
+  "run_at": "2026-12-22T13:04:18.613Z",
   "floors": {
     "trades": 37,
     "trades_v2": 451,
@@ -26,13 +26,6 @@
     },
     "signal_log": {
       "floor": 1938,
-      "mode": "daily",
-      "read": 1291,
-      "live": 4989,
-      "prior": 4989,
-      "fetched": 4989,
-      "written": true,
-      "reason": null,
       "shards": {
         "2026-09": 373,
         "2026-10": 1565,
@@ -40,7 +33,8 @@
         "2026-12": 731
       },
       "last_full_month": "2026-12",
-      "changed_outside_window": null
+      "written": false,
+      "reason": "signal_log: HTTP 500 {\"code\":\"57014\",\"details\":null,\"hint\":null,\"message\":\"canceling statement due to statement timeout\"}"
     },
     "settings": {
       "fetched": 1,
