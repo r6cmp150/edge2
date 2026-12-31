@@ -11403,17 +11403,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 2.38,
+    "best_exit_date": "2026-12-22",
+    "best_exit_timing": "ON",
+    "price_at_plus5_days": 1.4,
     "created_at": "2026-12-22T21:10:41.501964+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 1.93,
+    "price_at_plus2_days": 1.69,
     "spread_at_buy": 0.03000000000000025,
     "minutes_from_open": 218,
     "bars_since_signal": 0,
@@ -70610,17 +70610,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 2,
+    "best_exit_date": "2026-12-29",
+    "best_exit_timing": "AFTER",
+    "price_at_plus5_days": 1.37,
     "created_at": "2026-12-22T20:33:41.949573+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 1.165,
+    "price_at_plus2_days": 1.31,
     "spread_at_buy": 0.009999999999999787,
     "minutes_from_open": 220,
     "bars_since_signal": 0,
@@ -84113,17 +84113,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 5.2699,
+    "best_exit_date": "2026-12-29",
+    "best_exit_timing": "AFTER",
+    "price_at_plus5_days": 3.95,
     "created_at": "2026-12-22T17:24:59.263513+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 2.94,
+    "price_at_plus2_days": 3.91,
     "spread_at_buy": 0.029999999999999805,
     "minutes_from_open": 119,
     "bars_since_signal": 0,
@@ -90713,6 +90713,195 @@
     "execution_mode_source": null,
     "peak_rsi_provenance": "not_established",
     "peak_rsi_sampled_from": null,
+    "peak_rsi_correction_id": null
+  },
+  {
+    "id": "4f4f63c5-7d15-43f4-b2f9-10acf8e0bbba",
+    "signal_log_id": null,
+    "engine_source": "EDGE",
+    "ticker": "AIV",
+    "company": "AIV",
+    "buy_date": "2026-12-30",
+    "buy_time": "09:40",
+    "buy_day_of_week": "Wednesday",
+    "buy_session": "REGULAR",
+    "sell_date": "2026-12-30",
+    "sell_time": "12:47",
+    "sell_day_of_week": "Wednesday",
+    "shares": 500,
+    "buy_price": 1.28,
+    "sell_price": 1.3,
+    "pnl_dollars": 10.000000000000009,
+    "pnl_pct": 1.5625000000000013,
+    "signal_score": 105,
+    "signal_label": "SOFT BUY",
+    "rsi_at_buy": 46.666666666666664,
+    "volume_ratio_at_buy": 1.795410413553645,
+    "risk_score": 6,
+    "duration_classification": "WEEK",
+    "price_tier": "$1–$3",
+    "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+    "catalyst_setup": true,
+    "sub10_adjustment": 0,
+    "groq_at_purchase": null,
+    "news_at_buy": null,
+    "signals_fired_at_buy": [
+      "VOL_BUILD"
+    ],
+    "vol_build_near_miss_consecutive_days": null,
+    "vol_build_near_miss_vol_ratio": null,
+    "mean_reversion_near_miss_pct_below_ma": 1.346001583531267,
+    "mean_reversion_near_miss_rsi": 46.666666666666664,
+    "capped_by_at_buy": null,
+    "raw_atr_at_buy": 0.04250000000000002,
+    "trimmed_atr_at_buy": 0.04000000000000002,
+    "threshold_at_buy": 20,
+    "price_momentum_pts": 20,
+    "vol_spike_pts": 20,
+    "rsi_pts": 15,
+    "ma_pts": 10,
+    "vol_build_pts": 15,
+    "mean_reversion_pts": 0,
+    "cons_up_days": 1,
+    "cons_up_pts": 0,
+    "rel_strength_pts": 15,
+    "macro_adjustment_pts": 0,
+    "ma_pct_at_buy": 1.346001583531267,
+    "raw_score_at_buy": 105,
+    "distance_from_target": 8.5,
+    "momentum_protection": false,
+    "source": "App Signal",
+    "unified_recommendation_at_sale": null,
+    "unified_composite_at_sale": null,
+    "top_exit_factors_at_sale": null,
+    "top_hold_factors_at_sale": null,
+    "full_ure_factors_at_sale": null,
+    "lock_in_profits_fired": null,
+    "peak_risk_score_at_sale": null,
+    "peak_rsi_during_hold": 50.769230769230745,
+    "top_peak_risk_factors_at_sale": null,
+    "full_peak_risk_factors_at_sale": null,
+    "target_drift_pct": 1.7605633802816836,
+    "peak_price": 1.305,
+    "peak_price_date": "2026-12-30",
+    "trailing_stop_triggered": false,
+    "rsi_suspended_at_gain_pct": null,
+    "sell_timing_resolved": false,
+    "best_exit_price": null,
+    "best_exit_date": null,
+    "best_exit_timing": null,
+    "price_at_plus5_days": null,
+    "created_at": "2026-12-30T20:47:20.322105+00:00",
+    "signal_snapshot": null,
+    "exit_rule_id": null,
+    "minutes_late": null,
+    "price_at_plus1_day": null,
+    "price_at_plus2_days": null,
+    "spread_at_buy": 0.010000000000000009,
+    "minutes_from_open": 190,
+    "bars_since_signal": 0,
+    "entry_vs_signal_price_pct": null,
+    "sell_price_unverified": false,
+    "order_type": "market",
+    "filled_at": "2026-12-30T17:40:01.171+00:00",
+    "sell_order_type": "market",
+    "code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "sale_code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "bars_as_of_at_buy": "2026-12-30",
+    "position_id": "1798652401618",
+    "verdict_provenance": "not_recorded",
+    "signal_before_sale": {
+      "state": "NOT_ESTABLISHED",
+      "reason": "the sale date was left at its default (the day it was recorded), so a scan cannot be placed before the sale"
+    },
+    "macro_path": "pattern",
+    "sell_filled_at": "2026-12-30T20:47:00+00:00",
+    "sell_filled_at_source": "default",
+    "verdict_displayed_at_sale": {
+      "inputs": {
+        "rsi": 50.769230769230745,
+        "price": 1.305,
+        "score": 95,
+        "prev_rsi": 50.769230769230745,
+        "peak_price": 1.305,
+        "scanned_at": 1798659097123,
+        "hold_closes": 0,
+        "macro_condition": null,
+        "rsi_not_measured": null,
+        "price_unavailable": false,
+        "momentum_protection": false,
+        "earlier_session_close": false
+      },
+      "verdict": {
+        "label": "HOLD STRONG",
+        "pnlPct": 1.9531249999999931,
+        "factors": [
+          {
+            "name": "Within intended 4–5 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Early in hold window",
+            "points": 10
+          },
+          {
+            "name": "RSI 51 — band 35–55",
+            "points": 15
+          },
+          {
+            "name": "Current score 95 — support signal",
+            "points": 30
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          },
+          {
+            "name": "Catalyst setup active",
+            "points": 20
+          },
+          {
+            "name": "Near target — 8% away",
+            "points": 15
+          }
+        ],
+        "peakRisk": {
+          "score": 0,
+          "factors": [],
+          "topFactors": []
+        },
+        "composite": 125,
+        "hardFloor": false,
+        "topFactors": [
+          {
+            "name": "Current score 95 — support signal",
+            "points": 30
+          },
+          {
+            "name": "Within intended 4–5 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Catalyst setup active",
+            "points": 20
+          }
+        ]
+      },
+      "rendered_at": "2026-12-30T20:47:16.816Z"
+    },
+    "verdict_display_state": "CAPTURED_FILL_UNKNOWN",
+    "execution_mode": "paper",
+    "execution_mode_source": "copied_from_position",
+    "peak_rsi_provenance": "sampled_since",
+    "peak_rsi_sampled_from": "2026-12-30T17:40:03.222+00:00",
     "peak_rsi_correction_id": null
   },
   {
@@ -103579,6 +103768,205 @@
     "execution_mode_source": null,
     "peak_rsi_provenance": "not_established",
     "peak_rsi_sampled_from": null,
+    "peak_rsi_correction_id": null
+  },
+  {
+    "id": "56df8dbe-80f3-4ee1-a1b6-1ac8b3aaffb9",
+    "signal_log_id": null,
+    "engine_source": "EDGE",
+    "ticker": "MSAI",
+    "company": "MSAI",
+    "buy_date": "2026-12-30",
+    "buy_time": "09:38",
+    "buy_day_of_week": "Wednesday",
+    "buy_session": "REGULAR",
+    "sell_date": "2026-12-30",
+    "sell_time": "12:56",
+    "sell_day_of_week": "Wednesday",
+    "shares": 130,
+    "buy_price": 4,
+    "sell_price": 3.98,
+    "pnl_dollars": -2.6000000000000023,
+    "pnl_pct": -0.5000000000000004,
+    "signal_score": 65,
+    "signal_label": "SOFT BUY",
+    "rsi_at_buy": 66.16399622997173,
+    "volume_ratio_at_buy": 2.081981092140539,
+    "risk_score": 6,
+    "duration_classification": "3-DAY",
+    "price_tier": "$4–$9",
+    "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+    "catalyst_setup": false,
+    "sub10_adjustment": -10,
+    "groq_at_purchase": null,
+    "news_at_buy": null,
+    "signals_fired_at_buy": [
+      "VOL_BUILD"
+    ],
+    "vol_build_near_miss_consecutive_days": null,
+    "vol_build_near_miss_vol_ratio": null,
+    "mean_reversion_near_miss_pct_below_ma": 40.05945095296379,
+    "mean_reversion_near_miss_rsi": 66.16399622997173,
+    "capped_by_at_buy": null,
+    "raw_atr_at_buy": 0.4396428571428572,
+    "trimmed_atr_at_buy": 0.3026923076923077,
+    "threshold_at_buy": 20,
+    "price_momentum_pts": 20,
+    "vol_spike_pts": 10,
+    "rsi_pts": 0,
+    "ma_pts": 10,
+    "vol_build_pts": 15,
+    "mean_reversion_pts": 0,
+    "cons_up_days": 2,
+    "cons_up_pts": 5,
+    "rel_strength_pts": 15,
+    "macro_adjustment_pts": 0,
+    "ma_pct_at_buy": 40.05945095296379,
+    "raw_score_at_buy": 65,
+    "distance_from_target": 13.7,
+    "momentum_protection": false,
+    "source": "App Signal",
+    "unified_recommendation_at_sale": null,
+    "unified_composite_at_sale": null,
+    "top_exit_factors_at_sale": null,
+    "top_hold_factors_at_sale": null,
+    "full_ure_factors_at_sale": null,
+    "lock_in_profits_fired": null,
+    "peak_risk_score_at_sale": null,
+    "peak_rsi_during_hold": 66.16399622997173,
+    "top_peak_risk_factors_at_sale": null,
+    "full_peak_risk_factors_at_sale": null,
+    "target_drift_pct": -0.5422541086176575,
+    "peak_price": 4.005,
+    "peak_price_date": "2026-12-30",
+    "trailing_stop_triggered": false,
+    "rsi_suspended_at_gain_pct": null,
+    "sell_timing_resolved": false,
+    "best_exit_price": null,
+    "best_exit_date": null,
+    "best_exit_timing": null,
+    "price_at_plus5_days": null,
+    "created_at": "2026-12-30T20:56:21.925507+00:00",
+    "signal_snapshot": null,
+    "exit_rule_id": null,
+    "minutes_late": null,
+    "price_at_plus1_day": null,
+    "price_at_plus2_days": null,
+    "spread_at_buy": 1.37,
+    "minutes_from_open": 188,
+    "bars_since_signal": 0,
+    "entry_vs_signal_price_pct": null,
+    "sell_price_unverified": false,
+    "order_type": "market",
+    "filled_at": "2026-12-30T17:38:42.835+00:00",
+    "sell_order_type": "market",
+    "code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "sale_code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "bars_as_of_at_buy": "2026-12-30",
+    "position_id": "1798652323273",
+    "verdict_provenance": "not_recorded",
+    "signal_before_sale": {
+      "state": "NOT_ESTABLISHED",
+      "reason": "the sale date was left at its default (the day it was recorded), so a scan cannot be placed before the sale"
+    },
+    "macro_path": "pattern",
+    "sell_filled_at": "2026-12-30T20:56:00+00:00",
+    "sell_filled_at_source": "default",
+    "verdict_displayed_at_sale": {
+      "inputs": {
+        "rsi": 66.00378787878788,
+        "price": 3.98,
+        "score": 65,
+        "prev_rsi": 66.00378787878788,
+        "peak_price": 4.005,
+        "scanned_at": 1798659097132,
+        "hold_closes": 0,
+        "macro_condition": null,
+        "rsi_not_measured": null,
+        "price_unavailable": false,
+        "momentum_protection": false,
+        "earlier_session_close": false
+      },
+      "verdict": {
+        "label": "HOLD STRONG",
+        "pnlPct": -0.5000000000000004,
+        "factors": [
+          {
+            "name": "Within intended 2–3 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Early in hold window",
+            "points": 10
+          },
+          {
+            "name": "RSI 66 — band 65–75",
+            "points": -10
+          },
+          {
+            "name": "Current score 65 — support signal",
+            "points": 15
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          }
+        ],
+        "peakRisk": {
+          "score": -50,
+          "factors": [
+            {
+              "name": "40% above 20-day MA — severe overextension",
+              "points": -25
+            },
+            {
+              "name": "Gave back 5% off today's high",
+              "points": -25
+            }
+          ],
+          "topFactors": [
+            {
+              "name": "40% above 20-day MA — severe overextension",
+              "points": -25
+            },
+            {
+              "name": "Gave back 5% off today's high",
+              "points": -25
+            }
+          ]
+        },
+        "composite": 50,
+        "hardFloor": false,
+        "topFactors": [
+          {
+            "name": "Within intended 2–3 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Current score 65 — support signal",
+            "points": 15
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          }
+        ]
+      },
+      "rendered_at": "2026-12-30T20:56:15.428Z"
+    },
+    "verdict_display_state": "CAPTURED_FILL_UNKNOWN",
+    "execution_mode": "paper",
+    "execution_mode_source": "copied_from_position",
+    "peak_rsi_provenance": "sampled_since",
+    "peak_rsi_sampled_from": "2026-12-30T17:38:44.143+00:00",
     "peak_rsi_correction_id": null
   },
   {
@@ -144680,17 +145068,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 1.73,
+    "best_exit_date": "2026-12-22",
+    "best_exit_timing": "ON",
+    "price_at_plus5_days": 1.56,
     "created_at": "2026-12-22T20:33:52.273683+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 1.68,
+    "price_at_plus2_days": 1.62,
     "spread_at_buy": 0.010000000000000009,
     "minutes_from_open": 219,
     "bars_since_signal": 0,
@@ -155202,6 +155590,205 @@
     "execution_mode_source": null,
     "peak_rsi_provenance": "not_established",
     "peak_rsi_sampled_from": null,
+    "peak_rsi_correction_id": null
+  },
+  {
+    "id": "78db6211-3c57-4e89-b50c-a324e005ccc2",
+    "signal_log_id": null,
+    "engine_source": "EDGE",
+    "ticker": "RSKD",
+    "company": "RSKD",
+    "buy_date": "2026-12-30",
+    "buy_time": "10:04",
+    "buy_day_of_week": "Wednesday",
+    "buy_session": "REGULAR",
+    "sell_date": "2026-12-30",
+    "sell_time": "11:28",
+    "sell_day_of_week": "Wednesday",
+    "shares": 50,
+    "buy_price": 10.89,
+    "sell_price": 10.79,
+    "pnl_dollars": -5.000000000000071,
+    "pnl_pct": -0.9182736455463858,
+    "signal_score": 80,
+    "signal_label": "SOFT BUY",
+    "rsi_at_buy": 61.69354838709676,
+    "volume_ratio_at_buy": 1.4530026586454674,
+    "risk_score": 3,
+    "duration_classification": "3-DAY",
+    "price_tier": "$10–$20",
+    "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+    "catalyst_setup": false,
+    "sub10_adjustment": 0,
+    "groq_at_purchase": "REACH TARGET: 65% likely",
+    "news_at_buy": null,
+    "signals_fired_at_buy": [
+      "VOL_BUILD"
+    ],
+    "vol_build_near_miss_consecutive_days": null,
+    "vol_build_near_miss_vol_ratio": null,
+    "mean_reversion_near_miss_pct_below_ma": 3.672323107313722,
+    "mean_reversion_near_miss_rsi": 61.69354838709676,
+    "capped_by_at_buy": "recent swing high",
+    "raw_atr_at_buy": 0.39928571428571413,
+    "trimmed_atr_at_buy": 0.38230769230769224,
+    "threshold_at_buy": 20,
+    "price_momentum_pts": 0,
+    "vol_spike_pts": 20,
+    "rsi_pts": 20,
+    "ma_pts": 10,
+    "vol_build_pts": 15,
+    "mean_reversion_pts": 0,
+    "cons_up_days": 2,
+    "cons_up_pts": 5,
+    "rel_strength_pts": 10,
+    "macro_adjustment_pts": 0,
+    "ma_pct_at_buy": 3.672323107313722,
+    "raw_score_at_buy": 80,
+    "distance_from_target": 2.9,
+    "momentum_protection": false,
+    "source": "App Signal",
+    "unified_recommendation_at_sale": null,
+    "unified_composite_at_sale": null,
+    "top_exit_factors_at_sale": null,
+    "top_hold_factors_at_sale": null,
+    "full_ure_factors_at_sale": null,
+    "lock_in_profits_fired": null,
+    "peak_risk_score_at_sale": null,
+    "peak_rsi_during_hold": 61.69354838709676,
+    "top_peak_risk_factors_at_sale": null,
+    "full_peak_risk_factors_at_sale": null,
+    "target_drift_pct": 4.0225371776173695,
+    "peak_price": 10.89,
+    "peak_price_date": "2026-12-30",
+    "trailing_stop_triggered": false,
+    "rsi_suspended_at_gain_pct": null,
+    "sell_timing_resolved": false,
+    "best_exit_price": null,
+    "best_exit_date": null,
+    "best_exit_timing": null,
+    "price_at_plus5_days": null,
+    "created_at": "2026-12-30T19:28:39.311485+00:00",
+    "signal_snapshot": null,
+    "exit_rule_id": null,
+    "minutes_late": null,
+    "price_at_plus1_day": null,
+    "price_at_plus2_days": null,
+    "spread_at_buy": 0.009999999999999787,
+    "minutes_from_open": 214,
+    "bars_since_signal": 0,
+    "entry_vs_signal_price_pct": null,
+    "sell_price_unverified": false,
+    "order_type": "market",
+    "filled_at": "2026-12-30T18:04:57.216+00:00",
+    "sell_order_type": "market",
+    "code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "sale_code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "bars_as_of_at_buy": "2026-12-30",
+    "position_id": "1798653898118",
+    "verdict_provenance": "not_recorded",
+    "signal_before_sale": {
+      "state": "NOT_ESTABLISHED",
+      "reason": "the sale date was left at its default (the day it was recorded), so a scan cannot be placed before the sale"
+    },
+    "macro_path": "pattern",
+    "sell_filled_at": "2026-12-30T19:28:00+00:00",
+    "sell_filled_at_source": "default",
+    "verdict_displayed_at_sale": {
+      "inputs": {
+        "rsi": 60.20618556701028,
+        "price": 10.79,
+        "score": 80,
+        "prev_rsi": 60.20618556701028,
+        "peak_price": 10.89,
+        "scanned_at": 1798653967071,
+        "hold_closes": 0,
+        "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+        "rsi_not_measured": null,
+        "price_unavailable": false,
+        "momentum_protection": false,
+        "earlier_session_close": false
+      },
+      "verdict": {
+        "label": "HOLD STRONG",
+        "pnlPct": -0.9182736455463858,
+        "factors": [
+          {
+            "name": "Within intended 2–3 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Early in hold window",
+            "points": 10
+          },
+          {
+            "name": "RSI 60 — band 55–65",
+            "points": 20
+          },
+          {
+            "name": "Current score 80 — support signal",
+            "points": 15
+          },
+          {
+            "name": "Volume 1.5× — band 1.0–2.0× (middle)",
+            "points": 15
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          },
+          {
+            "name": "Price tier $10–$20 (best win rate)",
+            "points": 10
+          }
+        ],
+        "peakRisk": {
+          "score": -25,
+          "factors": [
+            {
+              "name": "Gave back 6% off today's high",
+              "points": -25
+            }
+          ],
+          "topFactors": [
+            {
+              "name": "Gave back 6% off today's high",
+              "points": -25
+            }
+          ]
+        },
+        "composite": 105,
+        "hardFloor": false,
+        "topFactors": [
+          {
+            "name": "Within intended 2–3 market-day window",
+            "points": 20
+          },
+          {
+            "name": "RSI 60 — band 55–65",
+            "points": 20
+          },
+          {
+            "name": "Current score 80 — support signal",
+            "points": 15
+          }
+        ]
+      },
+      "rendered_at": "2026-12-30T19:28:34.296Z"
+    },
+    "verdict_display_state": "CAPTURED_FILL_UNKNOWN",
+    "execution_mode": "paper",
+    "execution_mode_source": "copied_from_position",
+    "peak_rsi_provenance": "sampled_since",
+    "peak_rsi_sampled_from": "2026-12-30T18:04:59.259+00:00",
     "peak_rsi_correction_id": null
   },
   {
@@ -169049,6 +169636,209 @@
     "peak_rsi_correction_id": null
   },
   {
+    "id": "86fc946f-d2c9-4206-91fa-08c8b60b3089",
+    "signal_log_id": null,
+    "engine_source": "EDGE",
+    "ticker": "MSAI",
+    "company": "MSAI",
+    "buy_date": "2026-12-30",
+    "buy_time": "08:00",
+    "buy_day_of_week": "Wednesday",
+    "buy_session": "REGULAR",
+    "sell_date": "2026-12-30",
+    "sell_time": "09:37",
+    "sell_day_of_week": "Wednesday",
+    "shares": 130,
+    "buy_price": 4.16,
+    "sell_price": 4,
+    "pnl_dollars": -20.80000000000002,
+    "pnl_pct": -3.8461538461538494,
+    "signal_score": 75,
+    "signal_label": "SOFT BUY",
+    "rsi_at_buy": 67.12454212454213,
+    "volume_ratio_at_buy": 1.5667267808836791,
+    "risk_score": 6,
+    "duration_classification": "3-DAY",
+    "price_tier": "$4–$9",
+    "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+    "catalyst_setup": false,
+    "sub10_adjustment": -10,
+    "groq_at_purchase": null,
+    "news_at_buy": null,
+    "signals_fired_at_buy": [
+      "VOL_BUILD"
+    ],
+    "vol_build_near_miss_consecutive_days": null,
+    "vol_build_near_miss_vol_ratio": null,
+    "mean_reversion_near_miss_pct_below_ma": 45.086755602057735,
+    "mean_reversion_near_miss_rsi": 67.12454212454213,
+    "capped_by_at_buy": null,
+    "raw_atr_at_buy": 0.4396428571428572,
+    "trimmed_atr_at_buy": 0.3026923076923077,
+    "threshold_at_buy": 20,
+    "price_momentum_pts": 20,
+    "vol_spike_pts": 20,
+    "rsi_pts": 0,
+    "ma_pts": 10,
+    "vol_build_pts": 15,
+    "mean_reversion_pts": 0,
+    "cons_up_days": 2,
+    "cons_up_pts": 5,
+    "rel_strength_pts": 15,
+    "macro_adjustment_pts": 0,
+    "ma_pct_at_buy": 45.086755602057735,
+    "raw_score_at_buy": 75,
+    "distance_from_target": 16.1,
+    "momentum_protection": false,
+    "source": "App Signal",
+    "unified_recommendation_at_sale": null,
+    "unified_composite_at_sale": null,
+    "top_exit_factors_at_sale": null,
+    "top_hold_factors_at_sale": null,
+    "full_ure_factors_at_sale": null,
+    "lock_in_profits_fired": null,
+    "peak_risk_score_at_sale": null,
+    "peak_rsi_during_hold": 67.12454212454213,
+    "top_peak_risk_factors_at_sale": null,
+    "full_peak_risk_factors_at_sale": null,
+    "target_drift_pct": -3.2526230831315632,
+    "peak_price": 4.16,
+    "peak_price_date": "2026-12-30",
+    "trailing_stop_triggered": false,
+    "rsi_suspended_at_gain_pct": null,
+    "sell_timing_resolved": false,
+    "best_exit_price": null,
+    "best_exit_date": null,
+    "best_exit_timing": null,
+    "price_at_plus5_days": null,
+    "created_at": "2026-12-30T17:37:42.128888+00:00",
+    "signal_snapshot": null,
+    "exit_rule_id": null,
+    "minutes_late": null,
+    "price_at_plus1_day": null,
+    "price_at_plus2_days": null,
+    "spread_at_buy": 1.3400000000000003,
+    "minutes_from_open": 90,
+    "bars_since_signal": 0,
+    "entry_vs_signal_price_pct": null,
+    "sell_price_unverified": false,
+    "order_type": "market",
+    "filled_at": "2026-12-30T16:00:44.762+00:00",
+    "sell_order_type": "market",
+    "code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "sale_code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "bars_as_of_at_buy": "2026-12-30",
+    "position_id": "1798646445250",
+    "verdict_provenance": "not_recorded",
+    "signal_before_sale": {
+      "state": "NOT_ESTABLISHED",
+      "reason": "the sale date was left at its default (the day it was recorded), so a scan cannot be placed before the sale"
+    },
+    "macro_path": "groq",
+    "sell_filled_at": "2026-12-30T17:37:00+00:00",
+    "sell_filled_at_source": "default",
+    "verdict_displayed_at_sale": {
+      "inputs": {
+        "rsi": 66.16399622997173,
+        "price": 4.005,
+        "score": 75,
+        "prev_rsi": 66.16399622997173,
+        "peak_price": 4.16,
+        "scanned_at": 1798647183870,
+        "hold_closes": 0,
+        "macro_condition": null,
+        "rsi_not_measured": null,
+        "price_unavailable": false,
+        "momentum_protection": false,
+        "earlier_session_close": false
+      },
+      "verdict": {
+        "label": "HOLD STRONG",
+        "pnlPct": -3.7259615384615445,
+        "factors": [
+          {
+            "name": "Within intended 2–3 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Early in hold window",
+            "points": 10
+          },
+          {
+            "name": "RSI 66 — band 65–75",
+            "points": -10
+          },
+          {
+            "name": "Current score 75 — support signal",
+            "points": 15
+          },
+          {
+            "name": "Volume 2.0× — band 1.0–2.0× (middle)",
+            "points": 15
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          }
+        ],
+        "peakRisk": {
+          "score": -50,
+          "factors": [
+            {
+              "name": "37% above 20-day MA — severe overextension",
+              "points": -25
+            },
+            {
+              "name": "Gave back 4% off today's high",
+              "points": -25
+            }
+          ],
+          "topFactors": [
+            {
+              "name": "37% above 20-day MA — severe overextension",
+              "points": -25
+            },
+            {
+              "name": "Gave back 4% off today's high",
+              "points": -25
+            }
+          ]
+        },
+        "composite": 65,
+        "hardFloor": false,
+        "topFactors": [
+          {
+            "name": "Within intended 2–3 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Current score 75 — support signal",
+            "points": 15
+          },
+          {
+            "name": "Volume 2.0× — band 1.0–2.0× (middle)",
+            "points": 15
+          }
+        ]
+      },
+      "rendered_at": "2026-12-30T17:37:38.580Z"
+    },
+    "verdict_display_state": "CAPTURED_FILL_UNKNOWN",
+    "execution_mode": "paper",
+    "execution_mode_source": "copied_from_position",
+    "peak_rsi_provenance": "sampled_since",
+    "peak_rsi_sampled_from": "2026-12-30T16:00:46.012+00:00",
+    "peak_rsi_correction_id": null
+  },
+  {
     "id": "87179314-98c3-4ded-aae3-4d068cef7709",
     "signal_log_id": null,
     "engine_source": "EDGE",
@@ -173358,17 +174148,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 10,
+    "best_exit_date": "2026-12-24",
+    "best_exit_timing": "AFTER",
+    "price_at_plus5_days": 9.98,
     "created_at": "2026-12-22T21:10:50.412596+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 9.98,
+    "price_at_plus2_days": 10,
     "spread_at_buy": 0.010000000000001563,
     "minutes_from_open": 97,
     "bars_since_signal": 0,
@@ -181657,6 +182447,218 @@
     "peak_rsi_correction_id": null
   },
   {
+    "id": "8d7ba5cd-aee6-49c5-993b-6bc1f1da6f0d",
+    "signal_log_id": null,
+    "engine_source": "EDGE",
+    "ticker": "SGLY",
+    "company": "SGLY",
+    "buy_date": "2026-12-30",
+    "buy_time": "09:39",
+    "buy_day_of_week": "Wednesday",
+    "buy_session": "REGULAR",
+    "sell_date": "2026-12-30",
+    "sell_time": "10:00",
+    "sell_day_of_week": "Wednesday",
+    "shares": 80,
+    "buy_price": 7.8,
+    "sell_price": 8.15,
+    "pnl_dollars": 28.000000000000043,
+    "pnl_pct": 4.487179487179494,
+    "signal_score": 75,
+    "signal_label": "SOFT BUY",
+    "rsi_at_buy": 71.10222729868646,
+    "volume_ratio_at_buy": 2.3729133357828776,
+    "risk_score": 6,
+    "duration_classification": "DAY",
+    "price_tier": "$4–$9",
+    "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+    "catalyst_setup": false,
+    "sub10_adjustment": -10,
+    "groq_at_purchase": null,
+    "news_at_buy": null,
+    "signals_fired_at_buy": [
+      "VOL_BUILD",
+      "CONS_UP"
+    ],
+    "vol_build_near_miss_consecutive_days": null,
+    "vol_build_near_miss_vol_ratio": null,
+    "mean_reversion_near_miss_pct_below_ma": 126.66182346531056,
+    "mean_reversion_near_miss_rsi": 71.10222729868646,
+    "capped_by_at_buy": null,
+    "raw_atr_at_buy": 0.9692857142857143,
+    "trimmed_atr_at_buy": 0.7280769230769231,
+    "threshold_at_buy": 20,
+    "price_momentum_pts": 20,
+    "vol_spike_pts": 10,
+    "rsi_pts": 0,
+    "ma_pts": 10,
+    "vol_build_pts": 15,
+    "mean_reversion_pts": 0,
+    "cons_up_days": 4,
+    "cons_up_pts": 15,
+    "rel_strength_pts": 15,
+    "macro_adjustment_pts": 0,
+    "ma_pct_at_buy": 126.66182346531056,
+    "raw_score_at_buy": 75,
+    "distance_from_target": 4.4,
+    "momentum_protection": false,
+    "source": "App Signal",
+    "unified_recommendation_at_sale": null,
+    "unified_composite_at_sale": null,
+    "top_exit_factors_at_sale": null,
+    "top_hold_factors_at_sale": null,
+    "full_ure_factors_at_sale": null,
+    "lock_in_profits_fired": null,
+    "peak_risk_score_at_sale": null,
+    "peak_rsi_during_hold": 72.21306974190004,
+    "top_peak_risk_factors_at_sale": null,
+    "full_peak_risk_factors_at_sale": null,
+    "target_drift_pct": 4.104090560591707,
+    "peak_price": 8.15,
+    "peak_price_date": "2026-12-30",
+    "trailing_stop_triggered": false,
+    "rsi_suspended_at_gain_pct": null,
+    "sell_timing_resolved": false,
+    "best_exit_price": null,
+    "best_exit_date": null,
+    "best_exit_timing": null,
+    "price_at_plus5_days": null,
+    "created_at": "2026-12-30T18:00:37.732574+00:00",
+    "signal_snapshot": null,
+    "exit_rule_id": null,
+    "minutes_late": null,
+    "price_at_plus1_day": null,
+    "price_at_plus2_days": null,
+    "spread_at_buy": 2.3899999999999997,
+    "minutes_from_open": 189,
+    "bars_since_signal": 0,
+    "entry_vs_signal_price_pct": null,
+    "sell_price_unverified": false,
+    "order_type": "market",
+    "filled_at": "2026-12-30T17:39:43.429+00:00",
+    "sell_order_type": "market",
+    "code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "sale_code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "bars_as_of_at_buy": "2026-12-30",
+    "position_id": "1798652384073",
+    "verdict_provenance": "not_recorded",
+    "signal_before_sale": {
+      "state": "NOT_ESTABLISHED",
+      "reason": "the sale date was left at its default (the day it was recorded), so a scan cannot be placed before the sale"
+    },
+    "macro_path": "pattern",
+    "sell_filled_at": "2026-12-30T18:00:00+00:00",
+    "sell_filled_at_source": "default",
+    "verdict_displayed_at_sale": {
+      "inputs": {
+        "rsi": 72.21306974190004,
+        "price": 8.15,
+        "score": 75,
+        "prev_rsi": 72.21306974190004,
+        "peak_price": 8.15,
+        "scanned_at": 1798652420004,
+        "hold_closes": 0,
+        "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+        "rsi_not_measured": null,
+        "price_unavailable": false,
+        "momentum_protection": false,
+        "earlier_session_close": false
+      },
+      "verdict": {
+        "label": "LOCK IN PROFITS",
+        "pnlPct": 4.487179487179494,
+        "factors": [
+          {
+            "name": "Within intended exit-today window",
+            "points": 20
+          },
+          {
+            "name": "Early in hold window",
+            "points": 10
+          },
+          {
+            "name": "RSI 72 — band 65–75",
+            "points": -10
+          },
+          {
+            "name": "Current score 75 — support signal",
+            "points": 15
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          },
+          {
+            "name": "Near target — 4% away",
+            "points": 15
+          }
+        ],
+        "peakRisk": {
+          "score": -70,
+          "factors": [
+            {
+              "name": "127% above 20-day MA — severe overextension",
+              "points": -25
+            },
+            {
+              "name": "4 consecutive up days — exhaustion risk",
+              "points": -20
+            },
+            {
+              "name": "Gave back 15% off today's high",
+              "points": -25
+            }
+          ],
+          "topFactors": [
+            {
+              "name": "127% above 20-day MA — severe overextension",
+              "points": -25
+            },
+            {
+              "name": "Gave back 15% off today's high",
+              "points": -25
+            },
+            {
+              "name": "4 consecutive up days — exhaustion risk",
+              "points": -20
+            }
+          ]
+        },
+        "composite": 65,
+        "hardFloor": false,
+        "topFactors": [
+          {
+            "name": "Within intended exit-today window",
+            "points": 20
+          },
+          {
+            "name": "Current score 75 — support signal",
+            "points": 15
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          }
+        ]
+      },
+      "rendered_at": "2026-12-30T18:00:33.216Z"
+    },
+    "verdict_display_state": "CAPTURED_FILL_UNKNOWN",
+    "execution_mode": "paper",
+    "execution_mode_source": "copied_from_position",
+    "peak_rsi_provenance": "sampled_since",
+    "peak_rsi_sampled_from": "2026-12-30T17:39:45.141+00:00",
+    "peak_rsi_correction_id": null
+  },
+  {
     "id": "8d9433b2-d82d-4c64-93ac-7194f8fe2f99",
     "signal_log_id": null,
     "engine_source": "EDGE",
@@ -183504,17 +184506,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 5.2699,
+    "best_exit_date": "2026-12-29",
+    "best_exit_timing": "AFTER",
+    "price_at_plus5_days": 3.95,
     "created_at": "2026-12-22T16:28:33.896965+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 2.94,
+    "price_at_plus2_days": 3.91,
     "spread_at_buy": 0.4500000000000002,
     "minutes_from_open": 95,
     "bars_since_signal": 1,
@@ -192713,6 +193715,193 @@
     "peak_rsi_correction_id": null
   },
   {
+    "id": "993a2fe5-7d2d-49ed-8458-08865feaafbc",
+    "signal_log_id": null,
+    "engine_source": "EDGE",
+    "ticker": "NABL",
+    "company": "NABL",
+    "buy_date": "2026-12-30",
+    "buy_time": "09:38",
+    "buy_day_of_week": "Wednesday",
+    "buy_session": "REGULAR",
+    "sell_date": "2026-12-30",
+    "sell_time": "11:28",
+    "sell_day_of_week": "Wednesday",
+    "shares": 100,
+    "buy_price": 5.54,
+    "sell_price": 5.45,
+    "pnl_dollars": -8.999999999999986,
+    "pnl_pct": -1.6245487364620912,
+    "signal_score": 90,
+    "signal_label": "SOFT BUY",
+    "rsi_at_buy": 58.93536121673006,
+    "volume_ratio_at_buy": 1.3327756610993682,
+    "risk_score": 4,
+    "duration_classification": "WEEK",
+    "price_tier": "$4–$9",
+    "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+    "catalyst_setup": false,
+    "sub10_adjustment": 0,
+    "groq_at_purchase": null,
+    "news_at_buy": null,
+    "signals_fired_at_buy": [],
+    "vol_build_near_miss_consecutive_days": 0,
+    "vol_build_near_miss_vol_ratio": 1.3327756610993682,
+    "mean_reversion_near_miss_pct_below_ma": 3.380649981322377,
+    "mean_reversion_near_miss_rsi": 58.93536121673006,
+    "capped_by_at_buy": "recent swing high",
+    "raw_atr_at_buy": 0.22571428571428573,
+    "trimmed_atr_at_buy": 0.21346153846153842,
+    "threshold_at_buy": 20,
+    "price_momentum_pts": 20,
+    "vol_spike_pts": 20,
+    "rsi_pts": 20,
+    "ma_pts": 10,
+    "vol_build_pts": 0,
+    "mean_reversion_pts": 0,
+    "cons_up_days": 2,
+    "cons_up_pts": 5,
+    "rel_strength_pts": 15,
+    "macro_adjustment_pts": 0,
+    "ma_pct_at_buy": 3.380649981322377,
+    "raw_score_at_buy": 90,
+    "distance_from_target": 3.5,
+    "momentum_protection": false,
+    "source": "App Signal",
+    "unified_recommendation_at_sale": null,
+    "unified_composite_at_sale": null,
+    "top_exit_factors_at_sale": null,
+    "top_hold_factors_at_sale": null,
+    "full_ure_factors_at_sale": null,
+    "lock_in_profits_fired": null,
+    "peak_risk_score_at_sale": null,
+    "peak_rsi_during_hold": 58.93536121673006,
+    "top_peak_risk_factors_at_sale": null,
+    "full_peak_risk_factors_at_sale": null,
+    "target_drift_pct": 9.766997619699671,
+    "peak_price": 5.54,
+    "peak_price_date": "2026-12-30",
+    "trailing_stop_triggered": false,
+    "rsi_suspended_at_gain_pct": null,
+    "sell_timing_resolved": false,
+    "best_exit_price": null,
+    "best_exit_date": null,
+    "best_exit_timing": null,
+    "price_at_plus5_days": null,
+    "created_at": "2026-12-30T19:28:46.136285+00:00",
+    "signal_snapshot": null,
+    "exit_rule_id": null,
+    "minutes_late": null,
+    "price_at_plus1_day": null,
+    "price_at_plus2_days": null,
+    "spread_at_buy": 0.009999999999999787,
+    "minutes_from_open": 188,
+    "bars_since_signal": 0,
+    "entry_vs_signal_price_pct": null,
+    "sell_price_unverified": false,
+    "order_type": "market",
+    "filled_at": "2026-12-30T17:38:28.735+00:00",
+    "sell_order_type": "market",
+    "code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "sale_code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "bars_as_of_at_buy": "2026-12-30",
+    "position_id": "1798652309180",
+    "verdict_provenance": "not_recorded",
+    "signal_before_sale": {
+      "state": "NOT_ESTABLISHED",
+      "reason": "the sale date was left at its default (the day it was recorded), so a scan cannot be placed before the sale"
+    },
+    "macro_path": "pattern",
+    "sell_filled_at": "2026-12-30T19:28:00+00:00",
+    "sell_filled_at_source": "default",
+    "verdict_displayed_at_sale": {
+      "inputs": {
+        "rsi": 56.097560975609774,
+        "price": 5.45,
+        "score": 105,
+        "prev_rsi": 56.097560975609774,
+        "peak_price": 5.54,
+        "scanned_at": 1798653967073,
+        "hold_closes": 0,
+        "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+        "rsi_not_measured": null,
+        "price_unavailable": false,
+        "momentum_protection": false,
+        "earlier_session_close": false
+      },
+      "verdict": {
+        "label": "HOLD STRONG",
+        "pnlPct": -1.6245487364620912,
+        "factors": [
+          {
+            "name": "Within intended 4–5 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Early in hold window",
+            "points": 10
+          },
+          {
+            "name": "RSI 56 — band 55–65",
+            "points": 20
+          },
+          {
+            "name": "Current score 105 — support signal",
+            "points": 30
+          },
+          {
+            "name": "Score improved from 90 → 105",
+            "points": 20
+          },
+          {
+            "name": "Volume 1.4× — band 1.0–2.0× (middle)",
+            "points": 15
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          }
+        ],
+        "peakRisk": {
+          "score": 0,
+          "factors": [],
+          "topFactors": []
+        },
+        "composite": 130,
+        "hardFloor": false,
+        "topFactors": [
+          {
+            "name": "Current score 105 — support signal",
+            "points": 30
+          },
+          {
+            "name": "Within intended 4–5 market-day window",
+            "points": 20
+          },
+          {
+            "name": "RSI 56 — band 55–65",
+            "points": 20
+          }
+        ]
+      },
+      "rendered_at": "2026-12-30T19:28:40.274Z"
+    },
+    "verdict_display_state": "CAPTURED_FILL_UNKNOWN",
+    "execution_mode": "paper",
+    "execution_mode_source": "copied_from_position",
+    "peak_rsi_provenance": "sampled_since",
+    "peak_rsi_sampled_from": "2026-12-30T17:38:29.993+00:00",
+    "peak_rsi_correction_id": null
+  },
+  {
     "id": "993c07f7-e8b7-49ee-83ec-cb952828676a",
     "signal_log_id": null,
     "engine_source": "EDGE",
@@ -193470,6 +194659,201 @@
     "execution_mode_source": null,
     "peak_rsi_provenance": "not_established",
     "peak_rsi_sampled_from": null,
+    "peak_rsi_correction_id": null
+  },
+  {
+    "id": "9a513578-ee41-4cdf-b2a3-5079807426dc",
+    "signal_log_id": null,
+    "engine_source": "EDGE",
+    "ticker": "GCTS",
+    "company": "GCTS",
+    "buy_date": "2026-12-30",
+    "buy_time": "11:30",
+    "buy_day_of_week": "Wednesday",
+    "buy_session": "REGULAR",
+    "sell_date": "2026-12-30",
+    "sell_time": "12:47",
+    "sell_day_of_week": "Wednesday",
+    "shares": 400,
+    "buy_price": 1.48,
+    "sell_price": 1.53,
+    "pnl_dollars": 20.000000000000018,
+    "pnl_pct": 3.378378378378381,
+    "signal_score": 105,
+    "signal_label": "SOFT BUY",
+    "rsi_at_buy": 56.13207547169811,
+    "volume_ratio_at_buy": 1.4445395056304484,
+    "risk_score": 7,
+    "duration_classification": "WEEK",
+    "price_tier": "$1–$3",
+    "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+    "catalyst_setup": false,
+    "sub10_adjustment": 0,
+    "groq_at_purchase": "REACH TARGET: 25% likely",
+    "news_at_buy": "GCT Semiconductor Signs Letter of Intent with Munitus Edge for Advanced Security Integration",
+    "signals_fired_at_buy": [
+      "VOL_BUILD"
+    ],
+    "vol_build_near_miss_consecutive_days": null,
+    "vol_build_near_miss_vol_ratio": null,
+    "mean_reversion_near_miss_pct_below_ma": 11.951588502269301,
+    "mean_reversion_near_miss_rsi": 56.13207547169811,
+    "capped_by_at_buy": null,
+    "raw_atr_at_buy": 0.11821428571428574,
+    "trimmed_atr_at_buy": 0.10961538461538466,
+    "threshold_at_buy": 20,
+    "price_momentum_pts": 20,
+    "vol_spike_pts": 20,
+    "rsi_pts": 20,
+    "ma_pts": 10,
+    "vol_build_pts": 15,
+    "mean_reversion_pts": 0,
+    "cons_up_days": 2,
+    "cons_up_pts": 5,
+    "rel_strength_pts": 15,
+    "macro_adjustment_pts": 0,
+    "ma_pct_at_buy": 11.951588502269301,
+    "raw_score_at_buy": 105,
+    "distance_from_target": 17.9,
+    "momentum_protection": false,
+    "source": "App Signal",
+    "unified_recommendation_at_sale": null,
+    "unified_composite_at_sale": null,
+    "top_exit_factors_at_sale": null,
+    "top_hold_factors_at_sale": null,
+    "full_ure_factors_at_sale": null,
+    "lock_in_profits_fired": null,
+    "peak_risk_score_at_sale": null,
+    "peak_rsi_during_hold": 58.108108108108105,
+    "top_peak_risk_factors_at_sale": null,
+    "full_peak_risk_factors_at_sale": null,
+    "target_drift_pct": 2.951191827468782,
+    "peak_price": 1.535,
+    "peak_price_date": "2026-12-30",
+    "trailing_stop_triggered": false,
+    "rsi_suspended_at_gain_pct": null,
+    "sell_timing_resolved": false,
+    "best_exit_price": null,
+    "best_exit_date": null,
+    "best_exit_timing": null,
+    "price_at_plus5_days": null,
+    "created_at": "2026-12-30T20:47:11.493186+00:00",
+    "signal_snapshot": null,
+    "exit_rule_id": null,
+    "minutes_late": null,
+    "price_at_plus1_day": null,
+    "price_at_plus2_days": null,
+    "spread_at_buy": 0.010000000000000009,
+    "minutes_from_open": 300,
+    "bars_since_signal": 0,
+    "entry_vs_signal_price_pct": null,
+    "sell_price_unverified": false,
+    "order_type": "market",
+    "filled_at": "2026-12-30T19:30:09.185+00:00",
+    "sell_order_type": "market",
+    "code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "sale_code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "bars_as_of_at_buy": "2026-12-30",
+    "position_id": "1798659010001",
+    "verdict_provenance": "not_recorded",
+    "signal_before_sale": {
+      "state": "NOT_ESTABLISHED",
+      "reason": "the sale date was left at its default (the day it was recorded), so a scan cannot be placed before the sale"
+    },
+    "macro_path": "groq",
+    "sell_filled_at": "2026-12-30T20:47:00+00:00",
+    "sell_filled_at_source": "default",
+    "verdict_displayed_at_sale": {
+      "inputs": {
+        "rsi": 58.108108108108105,
+        "price": 1.535,
+        "score": 105,
+        "prev_rsi": 58.108108108108105,
+        "peak_price": 1.535,
+        "scanned_at": 1798659097130,
+        "hold_closes": 0,
+        "macro_condition": null,
+        "rsi_not_measured": null,
+        "price_unavailable": false,
+        "momentum_protection": false,
+        "earlier_session_close": false
+      },
+      "verdict": {
+        "label": "HOLD STRONG",
+        "pnlPct": 3.7162162162162122,
+        "factors": [
+          {
+            "name": "Within intended 4–5 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Early in hold window",
+            "points": 10
+          },
+          {
+            "name": "RSI 58 — band 55–65",
+            "points": 20
+          },
+          {
+            "name": "Current score 105 — support signal",
+            "points": 30
+          },
+          {
+            "name": "Volume 1.4× — band 1.0–2.0× (middle)",
+            "points": 15
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          }
+        ],
+        "peakRisk": {
+          "score": -15,
+          "factors": [
+            {
+              "name": "12% above 20-day MA — moderate overextension",
+              "points": -15
+            }
+          ],
+          "topFactors": [
+            {
+              "name": "12% above 20-day MA — moderate overextension",
+              "points": -15
+            }
+          ]
+        },
+        "composite": 110,
+        "hardFloor": false,
+        "topFactors": [
+          {
+            "name": "Current score 105 — support signal",
+            "points": 30
+          },
+          {
+            "name": "Within intended 4–5 market-day window",
+            "points": 20
+          },
+          {
+            "name": "RSI 58 — band 55–65",
+            "points": 20
+          }
+        ]
+      },
+      "rendered_at": "2026-12-30T20:47:08.045Z"
+    },
+    "verdict_display_state": "CAPTURED_FILL_UNKNOWN",
+    "execution_mode": "paper",
+    "execution_mode_source": "copied_from_position",
+    "peak_rsi_provenance": "sampled_since",
+    "peak_rsi_sampled_from": "2026-12-30T19:30:11.501+00:00",
     "peak_rsi_correction_id": null
   },
   {
@@ -235375,6 +236759,187 @@
     "peak_rsi_correction_id": null
   },
   {
+    "id": "bbc7fc57-f00c-4d79-bd05-351f6f133a60",
+    "signal_log_id": null,
+    "engine_source": "EDGE",
+    "ticker": "IONL",
+    "company": "IONL",
+    "buy_date": "2026-12-30",
+    "buy_time": "10:05",
+    "buy_day_of_week": "Wednesday",
+    "buy_session": "REGULAR",
+    "sell_date": "2026-12-30",
+    "sell_time": "12:47",
+    "sell_day_of_week": "Wednesday",
+    "shares": 80,
+    "buy_price": 6.44,
+    "sell_price": 6.58,
+    "pnl_dollars": 11.199999999999974,
+    "pnl_pct": 2.1739130434782554,
+    "signal_score": 100,
+    "signal_label": "SOFT BUY",
+    "rsi_at_buy": 51.84971098265896,
+    "volume_ratio_at_buy": 1.8190448620252195,
+    "risk_score": 6,
+    "duration_classification": "3-DAY",
+    "price_tier": "$4–$9",
+    "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+    "catalyst_setup": false,
+    "sub10_adjustment": 0,
+    "groq_at_purchase": null,
+    "news_at_buy": null,
+    "signals_fired_at_buy": [
+      "VOL_BUILD"
+    ],
+    "vol_build_near_miss_consecutive_days": null,
+    "vol_build_near_miss_vol_ratio": null,
+    "mean_reversion_near_miss_pct_below_ma": 8.339992429658949,
+    "mean_reversion_near_miss_rsi": 51.84971098265896,
+    "capped_by_at_buy": null,
+    "raw_atr_at_buy": 0.9564285714285715,
+    "trimmed_atr_at_buy": 0.8926923076923077,
+    "threshold_at_buy": 20,
+    "price_momentum_pts": 20,
+    "vol_spike_pts": 20,
+    "rsi_pts": 15,
+    "ma_pts": 10,
+    "vol_build_pts": 15,
+    "mean_reversion_pts": 0,
+    "cons_up_days": 2,
+    "cons_up_pts": 5,
+    "rel_strength_pts": 15,
+    "macro_adjustment_pts": 0,
+    "ma_pct_at_buy": 8.339992429658949,
+    "raw_score_at_buy": 100,
+    "distance_from_target": 20,
+    "momentum_protection": false,
+    "source": "App Signal",
+    "unified_recommendation_at_sale": null,
+    "unified_composite_at_sale": null,
+    "top_exit_factors_at_sale": null,
+    "top_hold_factors_at_sale": null,
+    "full_ure_factors_at_sale": null,
+    "lock_in_profits_fired": null,
+    "peak_risk_score_at_sale": null,
+    "peak_rsi_during_hold": 52.61660978384528,
+    "top_peak_risk_factors_at_sale": null,
+    "full_peak_risk_factors_at_sale": null,
+    "target_drift_pct": 1.9639016178808495,
+    "peak_price": 6.58,
+    "peak_price_date": "2026-12-30",
+    "trailing_stop_triggered": false,
+    "rsi_suspended_at_gain_pct": null,
+    "sell_timing_resolved": false,
+    "best_exit_price": null,
+    "best_exit_date": null,
+    "best_exit_timing": null,
+    "price_at_plus5_days": null,
+    "created_at": "2026-12-30T20:47:16.261051+00:00",
+    "signal_snapshot": null,
+    "exit_rule_id": null,
+    "minutes_late": null,
+    "price_at_plus1_day": null,
+    "price_at_plus2_days": null,
+    "spread_at_buy": 0.009999999999999787,
+    "minutes_from_open": 215,
+    "bars_since_signal": 0,
+    "entry_vs_signal_price_pct": null,
+    "sell_price_unverified": false,
+    "order_type": "market",
+    "filled_at": "2026-12-30T18:05:29.074+00:00",
+    "sell_order_type": "market",
+    "code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "sale_code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "bars_as_of_at_buy": "2026-12-30",
+    "position_id": "1798653929515",
+    "verdict_provenance": "not_recorded",
+    "signal_before_sale": {
+      "state": "NOT_ESTABLISHED",
+      "reason": "the sale date was left at its default (the day it was recorded), so a scan cannot be placed before the sale"
+    },
+    "macro_path": "pattern",
+    "sell_filled_at": "2026-12-30T20:47:00+00:00",
+    "sell_filled_at_source": "default",
+    "verdict_displayed_at_sale": {
+      "inputs": {
+        "rsi": 52.61660978384528,
+        "price": 6.58,
+        "score": 90,
+        "prev_rsi": 52.61660978384528,
+        "peak_price": 6.58,
+        "scanned_at": 1798659097127,
+        "hold_closes": 0,
+        "macro_condition": null,
+        "rsi_not_measured": null,
+        "price_unavailable": false,
+        "momentum_protection": false,
+        "earlier_session_close": false
+      },
+      "verdict": {
+        "label": "HOLD STRONG",
+        "pnlPct": 2.1739130434782554,
+        "factors": [
+          {
+            "name": "Within intended 2–3 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Early in hold window",
+            "points": 10
+          },
+          {
+            "name": "RSI 53 — band 35–55",
+            "points": 15
+          },
+          {
+            "name": "Current score 90 — support signal",
+            "points": 30
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          }
+        ],
+        "peakRisk": {
+          "score": 0,
+          "factors": [],
+          "topFactors": []
+        },
+        "composite": 90,
+        "hardFloor": false,
+        "topFactors": [
+          {
+            "name": "Current score 90 — support signal",
+            "points": 30
+          },
+          {
+            "name": "Within intended 2–3 market-day window",
+            "points": 20
+          },
+          {
+            "name": "RSI 53 — band 35–55",
+            "points": 15
+          }
+        ]
+      },
+      "rendered_at": "2026-12-30T20:47:12.523Z"
+    },
+    "verdict_display_state": "CAPTURED_FILL_UNKNOWN",
+    "execution_mode": "paper",
+    "execution_mode_source": "copied_from_position",
+    "peak_rsi_provenance": "sampled_since",
+    "peak_rsi_sampled_from": "2026-12-30T18:05:30.848+00:00",
+    "peak_rsi_correction_id": null
+  },
+  {
     "id": "bcc43163-1f28-4b65-93fc-5637ad01c6f0",
     "signal_log_id": null,
     "engine_source": "EDGE",
@@ -240089,6 +241654,191 @@
     "execution_mode_source": null,
     "peak_rsi_provenance": "not_established",
     "peak_rsi_sampled_from": null,
+    "peak_rsi_correction_id": null
+  },
+  {
+    "id": "c49ec046-d4d5-4aa7-850e-d60f976aa6e1",
+    "signal_log_id": null,
+    "engine_source": "EDGE",
+    "ticker": "IONL",
+    "company": "IONL",
+    "buy_date": "2026-12-30",
+    "buy_time": "09:39",
+    "buy_day_of_week": "Wednesday",
+    "buy_session": "REGULAR",
+    "sell_date": "2026-12-30",
+    "sell_time": "10:00",
+    "sell_day_of_week": "Wednesday",
+    "shares": 90,
+    "buy_price": 6.53,
+    "sell_price": 6.44,
+    "pnl_dollars": -8.099999999999987,
+    "pnl_pct": -1.3782542113323102,
+    "signal_score": 100,
+    "signal_label": "SOFT BUY",
+    "rsi_at_buy": 52.34553775743707,
+    "volume_ratio_at_buy": 1.7703814414005454,
+    "risk_score": 6,
+    "duration_classification": "WEEK",
+    "price_tier": "$4–$9",
+    "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+    "catalyst_setup": false,
+    "sub10_adjustment": 0,
+    "groq_at_purchase": null,
+    "news_at_buy": null,
+    "signals_fired_at_buy": [
+      "VOL_BUILD"
+    ],
+    "vol_build_near_miss_consecutive_days": null,
+    "vol_build_near_miss_vol_ratio": null,
+    "mean_reversion_near_miss_pct_below_ma": 9.77096028577435,
+    "mean_reversion_near_miss_rsi": 52.34553775743707,
+    "capped_by_at_buy": "recent swing high",
+    "raw_atr_at_buy": 0.9564285714285715,
+    "trimmed_atr_at_buy": 0.8926923076923077,
+    "threshold_at_buy": 20,
+    "price_momentum_pts": 20,
+    "vol_spike_pts": 20,
+    "rsi_pts": 15,
+    "ma_pts": 10,
+    "vol_build_pts": 15,
+    "mean_reversion_pts": 0,
+    "cons_up_days": 2,
+    "cons_up_pts": 5,
+    "rel_strength_pts": 15,
+    "macro_adjustment_pts": 0,
+    "ma_pct_at_buy": 9.77096028577435,
+    "raw_score_at_buy": 100,
+    "distance_from_target": 22.4,
+    "momentum_protection": false,
+    "source": "App Signal",
+    "unified_recommendation_at_sale": null,
+    "unified_composite_at_sale": null,
+    "top_exit_factors_at_sale": null,
+    "top_hold_factors_at_sale": null,
+    "full_ure_factors_at_sale": null,
+    "lock_in_profits_fired": null,
+    "peak_risk_score_at_sale": null,
+    "peak_rsi_during_hold": 52.34553775743707,
+    "top_peak_risk_factors_at_sale": null,
+    "full_peak_risk_factors_at_sale": null,
+    "target_drift_pct": 15.286794881066953,
+    "peak_price": 6.53,
+    "peak_price_date": "2026-12-30",
+    "trailing_stop_triggered": false,
+    "rsi_suspended_at_gain_pct": null,
+    "sell_timing_resolved": false,
+    "best_exit_price": null,
+    "best_exit_date": null,
+    "best_exit_timing": null,
+    "price_at_plus5_days": null,
+    "created_at": "2026-12-30T18:00:42.256165+00:00",
+    "signal_snapshot": null,
+    "exit_rule_id": null,
+    "minutes_late": null,
+    "price_at_plus1_day": null,
+    "price_at_plus2_days": null,
+    "spread_at_buy": 0.009999999999999787,
+    "minutes_from_open": 189,
+    "bars_since_signal": 0,
+    "entry_vs_signal_price_pct": null,
+    "sell_price_unverified": false,
+    "order_type": "market",
+    "filled_at": "2026-12-30T17:39:25.746+00:00",
+    "sell_order_type": "market",
+    "code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "sale_code_version": {
+      "app": "20261126210000",
+      "scoring": 3,
+      "scoring_hash": "da4d9f42ddf4e7169cfae56355d660dc9b267714c788d349d54e784257b8cb03"
+    },
+    "bars_as_of_at_buy": "2026-12-30",
+    "position_id": "1798652366205",
+    "verdict_provenance": "not_recorded",
+    "signal_before_sale": {
+      "state": "NOT_ESTABLISHED",
+      "reason": "the sale date was left at its default (the day it was recorded), so a scan cannot be placed before the sale"
+    },
+    "macro_path": "pattern",
+    "sell_filled_at": "2026-12-30T18:00:00+00:00",
+    "sell_filled_at_source": "default",
+    "verdict_displayed_at_sale": {
+      "inputs": {
+        "rsi": 52.34553775743707,
+        "price": 6.44,
+        "score": 100,
+        "prev_rsi": 52.34553775743707,
+        "peak_price": 6.53,
+        "scanned_at": 1798652420000,
+        "hold_closes": 0,
+        "macro_condition": "SECTOR_WEAKNESS_BIOTECH",
+        "rsi_not_measured": null,
+        "price_unavailable": false,
+        "momentum_protection": false,
+        "earlier_session_close": false
+      },
+      "verdict": {
+        "label": "HOLD STRONG",
+        "pnlPct": -1.3782542113323102,
+        "factors": [
+          {
+            "name": "Within intended 4–5 market-day window",
+            "points": 20
+          },
+          {
+            "name": "Early in hold window",
+            "points": 10
+          },
+          {
+            "name": "RSI 52 — band 35–55",
+            "points": 15
+          },
+          {
+            "name": "Current score 100 — support signal",
+            "points": 30
+          },
+          {
+            "name": "Volume 1.8× — band 1.0–2.0× (middle)",
+            "points": 15
+          },
+          {
+            "name": "Above 20-day MA",
+            "points": 15
+          }
+        ],
+        "peakRisk": {
+          "score": 0,
+          "factors": [],
+          "topFactors": []
+        },
+        "composite": 105,
+        "hardFloor": false,
+        "topFactors": [
+          {
+            "name": "Current score 100 — support signal",
+            "points": 30
+          },
+          {
+            "name": "Within intended 4–5 market-day window",
+            "points": 20
+          },
+          {
+            "name": "RSI 52 — band 35–55",
+            "points": 15
+          }
+        ]
+      },
+      "rendered_at": "2026-12-30T18:00:38.736Z"
+    },
+    "verdict_display_state": "CAPTURED_FILL_UNKNOWN",
+    "execution_mode": "paper",
+    "execution_mode_source": "copied_from_position",
+    "peak_rsi_provenance": "sampled_since",
+    "peak_rsi_sampled_from": "2026-12-30T17:39:27.126+00:00",
     "peak_rsi_correction_id": null
   },
   {
@@ -248724,17 +250474,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 3.5099,
+    "best_exit_date": "2026-12-29",
+    "best_exit_timing": "AFTER",
+    "price_at_plus5_days": 2.8,
     "created_at": "2026-12-22T20:33:47.129084+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 2.7,
+    "price_at_plus2_days": 2.74,
     "spread_at_buy": 0.009999999999999787,
     "minutes_from_open": 219,
     "bars_since_signal": 0,
@@ -272310,17 +274060,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 3.5099,
+    "best_exit_date": "2026-12-29",
+    "best_exit_timing": "AFTER",
+    "price_at_plus5_days": 2.8,
     "created_at": "2026-12-22T17:25:09.80544+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 2.7,
+    "price_at_plus2_days": 2.74,
     "spread_at_buy": 0.010000000000000231,
     "minutes_from_open": 96,
     "bars_since_signal": 0,
@@ -280822,17 +282572,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 2.38,
+    "best_exit_date": "2026-12-22",
+    "best_exit_timing": "ON",
+    "price_at_plus5_days": 1.4,
     "created_at": "2026-12-22T16:28:20.51517+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 1.93,
+    "price_at_plus2_days": 1.69,
     "spread_at_buy": 0.010000000000000009,
     "minutes_from_open": 95,
     "bars_since_signal": 1,
@@ -283080,17 +284830,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 5.2699,
+    "best_exit_date": "2026-12-29",
+    "best_exit_timing": "AFTER",
+    "price_at_plus5_days": 3.95,
     "created_at": "2026-12-22T20:33:59.540668+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 2.94,
+    "price_at_plus2_days": 3.91,
     "spread_at_buy": 0.3599999999999999,
     "minutes_from_open": 175,
     "bars_since_signal": 0,
@@ -295847,17 +297597,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 5.49,
+    "best_exit_date": "2026-12-22",
+    "best_exit_timing": "ON",
+    "price_at_plus5_days": 4.98,
     "created_at": "2026-12-22T21:10:46.869713+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 4.99,
+    "price_at_plus2_days": 5.2,
     "spread_at_buy": 0.009999999999999787,
     "minutes_from_open": 177,
     "bars_since_signal": 0,
@@ -299881,17 +301631,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 2.38,
+    "best_exit_date": "2026-12-22",
+    "best_exit_timing": "ON",
+    "price_at_plus5_days": 1.4,
     "created_at": "2026-12-22T17:25:04.088284+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 1.93,
+    "price_at_plus2_days": 1.69,
     "spread_at_buy": 0.009999999999999787,
     "minutes_from_open": 119,
     "bars_since_signal": 0,
@@ -313483,17 +315233,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 2.38,
+    "best_exit_date": "2026-12-22",
+    "best_exit_timing": "ON",
+    "price_at_plus5_days": 1.4,
     "created_at": "2026-12-22T17:41:53.057331+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 1.93,
+    "price_at_plus2_days": 1.69,
     "spread_at_buy": 0.009999999999999787,
     "minutes_from_open": 175,
     "bars_since_signal": 0,
@@ -319048,17 +320798,17 @@
     "peak_price_date": "2026-12-22",
     "trailing_stop_triggered": false,
     "rsi_suspended_at_gain_pct": null,
-    "sell_timing_resolved": false,
-    "best_exit_price": null,
-    "best_exit_date": null,
-    "best_exit_timing": null,
-    "price_at_plus5_days": null,
+    "sell_timing_resolved": true,
+    "best_exit_price": 2,
+    "best_exit_date": "2026-12-29",
+    "best_exit_timing": "AFTER",
+    "price_at_plus5_days": 1.37,
     "created_at": "2026-12-22T16:28:28.285277+00:00",
     "signal_snapshot": null,
     "exit_rule_id": null,
     "minutes_late": null,
-    "price_at_plus1_day": null,
-    "price_at_plus2_days": null,
+    "price_at_plus1_day": 1.165,
+    "price_at_plus2_days": 1.31,
     "spread_at_buy": 0.010000000000000009,
     "minutes_from_open": 97,
     "bars_since_signal": 0,
